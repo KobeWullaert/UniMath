@@ -111,7 +111,7 @@ MonoidalCategories/UnivalenceMonCat/TensorUnitLayer.v
 MonoidalCategories/UnivalenceMonCat/AssociatorUnitorsLayer.v
 MonoidalCategories/UnivalenceMonCat/FinalLayer.v
 MonoidalCategories/UnivalenceMonCat/EquivalenceMonCatCurried.v
-MonoidalCategories/UnivalenceMonCat/EquivalenceMonCatNonCurried.v
+MonoidalCategories/UnivalenceMonCat/EquivalenceBetweenMonoidalFormulations.v
 
 Core/Examples/Groupoids.v
 PseudoFunctors/Display/Base.v
