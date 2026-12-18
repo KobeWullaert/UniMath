@@ -319,6 +319,7 @@ ch4_rezk_completion=(
 )
 
 ch4_univalence=(
+    Bicategories/MonoidalCategories/UnivalenceMonCat/CurriedMonoidalCategories.v
     Bicategories/MonoidalCategories/UnivalenceMonCat/UnitLayer.v
     Bicategories/MonoidalCategories/UnivalenceMonCat/TensorLayer.v
     Bicategories/MonoidalCategories/UnivalenceMonCat/TensorUnitLayer.v
@@ -327,7 +328,6 @@ ch4_univalence=(
 )
 
 ch4_equivalence=(
-    Bicategories/MonoidalCategories/UnivalenceMonCat/CurriedMonoidalCategories.v
     Bicategories/MonoidalCategories/UnivalenceMonCat/EquivalenceMonCatCurried.v
     Bicategories/MonoidalCategories/UnivalenceMonCat/EquivalenceWhiskeredCurried.v
 )
